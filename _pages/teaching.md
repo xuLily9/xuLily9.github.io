@@ -11,6 +11,8 @@ nav_order: 5
 
 Organize your courses by years, topics, or universities, however you like! -->
 
+**Associate Fellow of the Higher Education Academy (AFHEA), 2024.**
+
 # University of Manchester 
 Teaching Assistant 
 - COMP10120 First Year Team Project 2020-21 Full Year
@@ -27,7 +29,9 @@ Teaching Assistant
 - COMP24412 Knowledge Based AI 2022-23 2nd Semester
 - COMP26120 Algorithms and Data Structures 2022-23 Full Year
 - COMP34120 AI and Games 2020-21 Full Year
-- COMP6INTRO Introduction for Master Student
+- COMP6INTRO Introduction for Master Students
+- COMP60711 Data Engineering (2024–25)
+- COMP12111 and COMP15111 (2025–26)
 
 # Manchester Metropolitan University
 

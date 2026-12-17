@@ -5,5 +5,5 @@ inline: true
 related_posts: false
 ---
 
-Great Britain-China Educational Trust Chiese Student Award
+Great Britain-China Educational Trust Chinese Student Award
 
