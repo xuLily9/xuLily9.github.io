@@ -1,118 +1,42 @@
 ---
 layout: page
-title: Resume
+title: CV
 permalink: /Resume/
 nav: true
+nav_order: 3
 ---
-<!-- ---
-layout: cv
-permalink: /cv/
-title: cv
-nav: true
-nav_order: 4
-cv_pdf: example_pdf.pdf
-description: 
-  # This is a description of the page. You can modify it in 'pages/_cv.md'. You can also change or remove the top pdf download button.
-toc:
-  sidebar: left
----
- -->
-<!-- ## Experience -->
 
-<!-- ### Education -->
-**Education:**
+## Academic appointments
 
-- **PhD in Computer Science**
-  - *The University of Manchester*
-  - *Advisor: Dr. Louise A. Dennis*
-  - *September 2020 - Present*
+**Research Associate**, University of Manchester (2025–present)
 
-- **BSc in Computer Science with Software Development**
-  - *University of Liverpool*
-  - *Degree: First Class (Honours)*
-  - *September 2018 - June 2020*
+Research on human–robot collaboration, safety modelling and simulation within the Royal Society UK–Japan ARCHES project.
 
-- **BSc in Information Systems**
-  - *Xi’an Jiao Tong Liverpool University*
-  - *GPA: 3.95/4.5 (Top 10%)*
-  - *August 2016 - June 2018*
+## Education
 
-<!-- ## Research Experience -->
-**Research Experience:**
-<!-- ### Autonomous And Verification Group, University of Manchester -->
-- **Ph.D. Research**
-  - *Supervisor: Dr. Louise A. Dennis*
-  - *Dec. 2020 - Present*
-  - *Dialogue Explanation Theory for Symbolic AI System*
-    - Proposed Dialogue Explanation theory for symbolic and Neuro-Symbolic AI system
-    - Implemented Symbolic AI System and generated explanations based on Dialogue Theory
-    - Conducted user evaluations to assess user-friendliness of the dialogue explanation system
-  - *Publications:* AAMAS 2023, XLoKR 2022, AIES Student Track 2022
+**PhD in Computer Science**, University of Manchester (2024)
 
-<!-- ### Autonomous And Verification Group, University of Liverpool -->
-- **Undergraduate Final Year Research**
-  - *Supervisor: Dr. Louise A. Dennis*
-  - *Sept. 2019 - Jun. 2020*
-  - *Eldercare Robot Demonstration on a Pepper Robot*
-    - Designed the UX of Pepper Robot for elderly people to deliver better medical service
-    - Presented concepts obtained from applications of the PROforma/ Tallis system
+Research on dialogue-based explanations for reasoning AI systems.
 
-<!-- ### XJTLU Virtual Engineering Center, Xi’an JiaoTong Liverpool University -->
-- **Undergraduate Researcher**
-  - *Supervisor: Prof. Hai-Ning Liang*
-  - *Mar. 2018 - Sept. 2018*
-  - *Data Science for Analyzing Student Learning Performance*
-    - Analyzed a dataset to investigate the links between student attendance and student grade
-    - Developed a machine learning model using R and Tableau to provide insightful analysis
+## Research interests
 
-**Public Engagement:**
-- **School Inward Visit**
-  - *The University of Manchester*
+Explainable AI, human–AI interaction, human–robot collaboration, safety modelling and intelligent decision-making.
 
-- **Science X Event, Lego Robot Demo**
-  - *The University of Manchester*
+## Publications
 
-- **Computer Science Open Day, Nao Robot Demo**
-  - *The University of Manchester*
+See the [publications page]({{ '/publications/' | relative_url }}).
 
-<!-- + Sept. 2015 - Feb. 2021: Ulsan National Institute of Science and Technology (UNIST), Ulsan, South Korea.
-    + Ph.D. in Computer Science (advisor: <a href="http://sailab.kaist.ac.kr/members/jaesik/">Jaesik Choi</a>).
+## Teaching and professional recognition
 
+- Associate Fellow of the Higher Education Academy (AFHEA), 2024.
+- Teaching and student supervision in computer science, AI and programming.
+- See [Teaching]({{ '/teaching/' | relative_url }}) for selected experience.
 
-+ Sept. 2008 - Sept. 2013: Hanoi University of Science and Technology, Hanoi, Vietnam.
-    + B.E. in Mathematics and Informatics. -->
+## Selected awards
 
-<!-- ### Work experience
+- Great Britain-China Educational Trust Chinese Student Award, 2023.
+- AI, Ethics and Society Conference Travel Scholarship, 2022.
 
-+ Feb. 2021 - present: Postdoctoral Researcher, Korean Advanced Institute of Science and Technology (KAIST), South Korea.
-    
-+ Mar. 2020 - May 2020: Research Intern, VinAI Research, VinGroup, Hanoi, Vietnam. 
-    + Host: <a href="https://sites.google.com/site/buihhung/">Hung Bui</a> and <a href="https://scholar.google.com/citations?user=PnwSuNMAAAAJ&hl=en">Toan Tran</a>. 
-    
+## Public engagement
 
-+ Sept. 2014- Jul. 2015: Data Scientist, VinEcom, VinGroup, Hanoi, Vietnam.
-
-+ Sept. 2013 - Aug. 2014: Software Engineer, Viettel, Hanoi, Vietnam.
- -->
-<!-- ### Awards and Honors
-
-+ DAAD AInet Fellowship (2023)
-+ Naver Ph.D. Fellowship (2019)
-+ ICML 2019 travel award 
-+ ICML 2016 travel award (declined) -->
-<!-- + Ulsan National Institute of Science and Technology Ph.D. Scholarship (2015-2021)
- -->
-**Skills**
-+ Programming: Python, Java, JavaScript, PHP, Prolog
-+ Machine learning framework: Pytorch, Tensorflow.
-+ Other technologies: MySQL, jQuery, Ajax, Git, XCode, Atom, Anaconda, SPSS 
-+ Languages: Chinese (Native), English (Proficient)
-
-**MEMBERSHIPS AND AFFILIATIONS**
-
-- Autonomy and Verification Research Group, Department of Computer Science, member
-- Manchester Centre for Robotics and AI, member
-
-<!-- ### Professional Service -->
-
-<!-- + Reviewer (ICML, NeurIPS, AISTATS, AAAI). -->
+Robotics demonstrations and programming workshops for schools and public audiences at the University of Manchester.
